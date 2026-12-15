@@ -45,5 +45,3 @@ This checks file integrity only: it **does not execute notebooks, train models, 
 ## Limitations and portfolio context
 
 The source data describes historical periods and should not be interpreted as current housing listings or forecasts. Geographic plots may require additional compatible visualization/geospatial packages.
-
-For an internship discussion, explain the data preparation, methods selected, evaluation limits, and what you would improve for reliable reproducibility. Original notebooks and assignment resources remain preserved.
